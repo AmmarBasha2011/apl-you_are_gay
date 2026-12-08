@@ -1,0 +1,20 @@
+{
+  "name": "you_are_gay",
+  "package": "you-are-gay",
+  "version": "1.0.0",
+  "title": "مكتبة you_are_gay — مكتبة fancy_text للغة APL للغة APL",
+  "description": "مكتبة fancy_text للغة APL. كلمات عربية للغة APL تلف حزمة fancy_text.",
+  "entry": "you_are_gay_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "you-are-gay"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "you_are_gay"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-you_are_gay"
+}
